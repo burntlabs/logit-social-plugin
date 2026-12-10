@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "logit": {
+      "type": "http",
+      "url": "https://logit.social/mcp",
+      "oauth": {
+        "clientId": "526cd4badf91731f38626ada94b31d80",
+        "callbackPort": 34187,
+        "scopes": "mcp.journal.read mcp.journal.write mcp.tasks.read mcp.tasks.write"
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "burntlabs",
+  "owner": {
+    "name": "Burnt Labs Pty Ltd",
+    "email": "info@burntlabs.co",
+    "url": "https://logit.social"
+  },
+  "description": "Plugins from Burnt Labs, the makers of Logit Social.",
+  "plugins": [
+    {
+      "name": "logit-social",
+      "source": "./",
+      "description": "Save a conversation to your private Logit journal and follow up on the tasks you chose.",
+      "category": "productivity"
+    }
+  ]
+}
