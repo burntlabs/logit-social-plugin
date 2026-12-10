@@ -1,7 +1,7 @@
 {
   "name": "logit-social",
   "displayName": "Logit Social",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Save a conversation to your private Logit journal and follow up on the tasks you chose.",
   "author": {
     "name": "Burnt Labs Pty Ltd",
@@ -12,7 +12,7 @@
   "repository": "https://github.com/burntlabs/logit-social-plugin",
   "license": "MIT",
   "keywords": ["journal", "goals", "habits", "tasks"],
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://github.com/burntlabs/logit-social-plugin#readme",
   "supportUrl": "https://logit.social/help/support",
   "privacyPolicyUrl": "https://logit.social/help/privacy",
